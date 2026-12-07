@@ -1,0 +1,17 @@
+{
+  "name": "com.sofbflt.engin-vehicle-library",
+  "version": "1.0.0",
+  "displayName": "Engin Vehicle & Engine Library",
+  "description": "Vehicle and engine 3D resources with an RPM-driven layered engine audio controller.",
+  "unity": "2021.3",
+  "keywords": [
+    "vehicle",
+    "engine",
+    "audio",
+    "rpm",
+    "gltf"
+  ],
+  "author": {
+    "name": "sofbflt-cloud"
+  }
+}
